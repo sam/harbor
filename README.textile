@@ -3,3 +3,7 @@ h1. Welcome to Harbor!
 Latest test results:
 
 !https://secure.travis-ci.org/sam/harbor.png!:http://travis-ci.org/sam/harbor
+
+h2. Feature Proposals
+
+See "docs/feature-proposals.md":docs/feature-proposals.md for the procedure from idea to delivered feature (issue, pending documentation, tests, implementation, and final review).
